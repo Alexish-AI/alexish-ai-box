@@ -27,6 +27,12 @@ A search engine can correctly retrieve both data sheets. The harder problem is d
 
 For the L12, the system should give the warranty period and cite the section. For the L12S, it should explain which information is missing.
 
+## Feedback and contact
+
+[Discussions](https://github.com/Alexish-AI/alexish-ai-box/discussions) · [Ask a question](https://github.com/Alexish-AI/alexish-ai-box/discussions/new?category=q-a) · [Suggest an idea](https://github.com/Alexish-AI/alexish-ai-box/discussions/new?category=ideas) · [Report a bug](https://github.com/Alexish-AI/alexish-ai-box/issues/new)
+
+For private inquiries and business proposals, email [contact@alexish.ru](mailto:contact@alexish.ru).
+
 ---
 
 *The documents and model numbers are fictional. This example describes a test case. The repository contains no source code or installation package.*
