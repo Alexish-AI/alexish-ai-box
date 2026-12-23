@@ -27,6 +27,12 @@
 
 Для L12 система должна назвать срок и сослаться на раздел паспорта. Для L12S она должна объяснить, каких сведений не хватает.
 
+## Обратная связь
+
+[Форум](https://github.com/Alexish-AI/alexish-ai-box/discussions) · [Задать вопрос](https://github.com/Alexish-AI/alexish-ai-box/discussions/new?category=q-a) · [Предложить идею](https://github.com/Alexish-AI/alexish-ai-box/discussions/new?category=ideas) · [Сообщить об ошибке](https://github.com/Alexish-AI/alexish-ai-box/issues/new)
+
+По личным вопросам и предложениям о сотрудничестве пишите на [contact@alexish.ru](mailto:contact@alexish.ru).
+
 ---
 
 *Модели и документы вымышлены. Пример показывает критерий проверки прототипа. Здесь нет исходного кода или готового дистрибутива.*
